@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Ping coming soon page</title>
+</head>
+<body>
+  <main>
+    <div class="logo"><img  src="./images/logo.svg" alt=""></div>
+    <h1> We are launching <span>soon!</span></h1>
+    <p>  Subscribe and get notified</p>
+    <div class="form">
+      <div><input type="email" placeholder="your email address" id="email">
+        <p id="invalid">please provide a valid email </p>
+      </div>
+      <button type="submit" class="btn" id="btn">Notify Me</button>
+    </div>
+    <div class="dash-img">
+      <img src="./images/illustration-dashboard.png" alt="">
+    </div>
+    <div class="icons">
+    <i class="fa-brands fa-facebook-f"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-instagram"></i>
+    </div>
+    <p class="copyright">&copy; Copyright Ping. All rights reserved.</p>
+  </main>
+  <script>
+    const email = document.getElementById('email');
+    const btn = document.getElementById('btn');
+    const invalid = document.getElementById('invalid');
+    btn.addEventListener('click', function () {
+      if(!(/\w+(@)\w+\.[a-z]{2,3}/ig).test(email.value)){
+        invalid.style.visibility = 'visible';
+      }else {
+        invalid.style.visibility = 'hidden';
+      }
+    });
+  </script>
+  <script src="https://kit.fontawesome.com/eec69c5d8b.js" crossorigin="anonymous"></script>
+</body>
+</html>
